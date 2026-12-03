@@ -1,0 +1,35 @@
+{
+  "id": "8948ef612c531db5",
+  "title": "25°C",
+  "artists": [
+    "万妮达Vinida Weng",
+    "万妮达",
+    "万妮達"
+  ],
+  "album": "25°C",
+  "albums": [
+    "25°C",
+    "25°C - Single"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [],
+  "sourceIds": {
+    "qqMusicId": [
+      "002vLHzq2nIta1"
+    ],
+    "ncmMusicId": [
+      "3463348970"
+    ],
+    "appleMusicId": [
+      "6836721850"
+    ],
+    "isrc": [
+      "CNUM72600854"
+    ]
+  },
+  "author": {},
+  "license": "",
+  "sourceUrl": ""
+}

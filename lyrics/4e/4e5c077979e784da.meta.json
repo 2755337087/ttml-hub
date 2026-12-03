@@ -1,0 +1,42 @@
+{
+  "id": "4e5c077979e784da",
+  "title": "房间•2025",
+  "artists": [
+    "刘兆宇",
+    "覆予",
+    "劉兆宇"
+  ],
+  "album": "房间•2025",
+  "albums": [
+    "房间•2025",
+    "房间•2025 - Single",
+    "房間•2025 - Single"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [
+    "房间•2025(伴奏)",
+    "房間•2025",
+    "房間•2025(伴奏)"
+  ],
+  "sourceIds": {
+    "ncmMusicId": [
+      "2662286672"
+    ],
+    "appleMusicId": [
+      "1817178027",
+      "1817178028"
+    ],
+    "isrc": [
+      "QNSM12501354",
+      "QNSM12501532"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}
