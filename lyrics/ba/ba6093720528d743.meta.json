@@ -1,0 +1,42 @@
+{
+  "id": "ba6093720528d743",
+  "title": "Beautiful World",
+  "artists": [
+    "宇多田ヒカル",
+    "宇多田光"
+  ],
+  "album": "Beautiful World / Kiss & Cry",
+  "albums": [
+    "Beautiful World / Kiss & Cry",
+    "Heart Station (Remastered 2018)",
+    "Beautiful World (2021 Remastered)"
+  ],
+  "language": "ja",
+  "hasTranslation": true,
+  "hasTransliteration": true,
+  "aliases": [
+    "Beautiful World (Remastered 2018)",
+    "Beautiful World (2021 Remastered)"
+  ],
+  "sourceIds": {
+    "qqMusicId": [
+      "002zVGXj1risEP"
+    ],
+    "ncmMusicId": [
+      "666443"
+    ],
+    "appleMusicId": [
+      "1444575351",
+      "1445033374",
+      "1548597258"
+    ],
+    "isrc": [
+      "JPPO01806081",
+      "JPTO00700774",
+      "JPPO02004049"
+    ]
+  },
+  "author": {},
+  "license": "",
+  "sourceUrl": ""
+}
