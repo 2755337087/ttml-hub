@@ -1,0 +1,33 @@
+{
+  "id": "bd40ec538ff367dc",
+  "title": "七里香 (Live)",
+  "artists": [
+    "周杰伦",
+    "周杰倫",
+    "Jay Chou"
+  ],
+  "album": "周杰伦地表最强世界巡回演唱会",
+  "albums": [
+    "周杰伦地表最强世界巡回演唱会",
+    "周杰倫地表最強世界巡迴演唱會",
+    "Jay Chou The Invincible Concert Tour"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "1721465241"
+    ],
+    "isrc": [
+      "TWK971901224"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}

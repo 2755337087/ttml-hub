@@ -1,0 +1,41 @@
+{
+  "id": "5412402f09c633f4",
+  "title": "爱而不得 (Live)",
+  "artists": [
+    "薛之谦",
+    "黄子弘凡",
+    "薛之謙",
+    "黃子弘凡",
+    "Joker Xue",
+    "Lars Huang"
+  ],
+  "album": "音乐缘计划3 第1期",
+  "albums": [
+    "音乐缘计划3 第1期",
+    "音乐缘计划3 第1期 (Live)",
+    "音樂緣計劃3 第1期 (Live)"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [
+    "愛而不得 (Live)"
+  ],
+  "sourceIds": {
+    "ncmMusicId": [
+      "3457799633"
+    ],
+    "appleMusicId": [
+      "6832052460"
+    ],
+    "isrc": [
+      "HKD013015100"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}
