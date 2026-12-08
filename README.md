@@ -23,3 +23,5 @@ LunaBeat TTML 歌词站是一个面向 LunaBeat 及其他播放器的开放歌�
 配套播放器与歌词编辑器：[LunaBeat](https://github.com/2755337087/LunaBeat)
 
 Apple Music增强模块：[AM-plus-plus](https://github.com/Zennmn/AM-plus-plus/)
+
+本地音乐播放器：[光锥音乐](https://coneplayer.trantor.ink/#/)
