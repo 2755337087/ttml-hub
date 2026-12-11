@@ -13,7 +13,12 @@
   "hasTransliteration": false,
   "aliases": [],
   "sourceIds": {
-    "appleMusicId": "1134344911"
+    "qqMusicId": [
+      "004fneUm24gD2c"
+    ],
+    "appleMusicId": [
+      "1134344911"
+    ]
   },
   "author": {},
   "license": "",

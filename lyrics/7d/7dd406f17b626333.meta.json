@@ -15,9 +15,15 @@
   "hasTransliteration": false,
   "aliases": [],
   "sourceIds": {
-    "qqMusicId": "001C6s7N03kFvq",
-    "ncmMusicId": "1361988914",
-    "appleMusicId": "1821576270"
+    "qqMusicId": [
+      "001C6s7N03kFvq"
+    ],
+    "ncmMusicId": [
+      "1361988914"
+    ],
+    "appleMusicId": [
+      "1821576270"
+    ]
   },
   "author": {
     "githubId": "76586484",

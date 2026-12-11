@@ -1,0 +1,38 @@
+{
+  "id": "639a3c4af05700dd",
+  "title": "我不难过",
+  "artists": [
+    "李荣浩",
+    "李榮浩",
+    "Li Ronghao"
+  ],
+  "album": "我不难过",
+  "albums": [
+    "我不难过",
+    "我不难过 - Single",
+    "我不難過 - Single"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [
+    "我不難過"
+  ],
+  "sourceIds": {
+    "qqMusicId": [
+      "0029ZA6u3rZBfb"
+    ],
+    "ncmMusicId": [
+      "3469027121"
+    ],
+    "appleMusicId": [
+      "6842293487"
+    ],
+    "isrc": [
+      "HKE672602943"
+    ]
+  },
+  "author": {},
+  "license": "",
+  "sourceUrl": ""
+}

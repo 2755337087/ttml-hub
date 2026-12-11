@@ -1,0 +1,32 @@
+{
+  "id": "157d3afed012dee5",
+  "title": "螺旋 - RASEN - Acoustic Ver. -",
+  "artists": [
+    "9Lana"
+  ],
+  "album": "螺旋 - RASEN - Acoustic Ver. - - Single",
+  "albums": [
+    "螺旋 - RASEN - Acoustic Ver. - - Single",
+    "RASEN Acoustic Ver - Single"
+  ],
+  "language": "ja",
+  "hasTranslation": true,
+  "hasTransliteration": true,
+  "aliases": [
+    "RASEN Acoustic Ver"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "6796579286"
+    ],
+    "isrc": [
+      "JPU902603223"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}
