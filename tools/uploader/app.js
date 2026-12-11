@@ -473,7 +473,7 @@ publishButton.addEventListener("click", async () => {
     }
     message(result.message, "success");
   } catch (error) {
-    message(`推送失败：${error.message}`, "error");
+    message(error.message, "error");
   } finally {
     busy = false;
     updateCount();

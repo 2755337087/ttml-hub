@@ -241,19 +241,85 @@ async function saveSong(body) {
   };
 }
 
+async function runGit(step, args, options = {}) {
+  try {
+    return await exec("git", args, { cwd: root, ...options });
+  } catch (error) {
+    const detail = error.stderr?.trim() || error.stdout?.trim() || error.message;
+    throw new Error(`${step}失败。 ${detail}`, { cause: error });
+  }
+}
+
+/**
+ * 推送 main 到 origin。若远程存在本地没有的提交导致 non-fast-forward 被拒，
+ * 自动暂存工作区未提交改动 → rebase 到最新 origin/main → 恢复改动 → 重新推送。
+ * 遇到无法自动解决的冲突时中止 rebase 并恢复现场，不留下半完成状态。
+ */
+async function pushWithAutoRebase() {
+  try {
+    return await runGit("推送到 GitHub", ["push"], { timeout: 120000 });
+  } catch (error) {
+    const cause = error.cause ?? {};
+    const output = `${cause.stderr ?? ""}${cause.stdout ?? ""}${error.message ?? ""}`;
+    const rejected = /rejected|fetch first|non-fast-forward|updates were rejected/i.test(output);
+    if (!rejected) throw error;
+
+    // 拉取远程引用，确认确实是“本地落后”，而不是认证、网络等其他推送错误
+    await runGit("获取远程更新", ["fetch", "origin"]);
+    const { stdout: behindRaw } = await runGit("检查远程更新", ["rev-list", "--count", "HEAD..origin/main"]);
+    const behind = Number(behindRaw.trim() || "0");
+    if (behind === 0) throw error;
+
+    // rebase 要求工作区干净：先把未提交的脚本等改动暂存，结束后原样恢复
+    const { stdout: statusRaw } = await runGit("检查工作区", ["status", "--porcelain", "--untracked-files=no"]);
+    const hasLocalChanges = statusRaw.trim().length > 0;
+    let stashed = false;
+    if (hasLocalChanges) {
+      await runGit("暂存本地改动", ["stash", "push", "-m", "uploader-auto-rebase"]);
+      stashed = true;
+    }
+
+    try {
+      await runGit("合并远程更新", ["rebase", "origin/main"]);
+    } catch (rebaseError) {
+      await runGit("中止合并", ["rebase", "--abort"]).catch(() => {});
+      if (stashed) await runGit("恢复本地改动", ["stash", "pop"]).catch(() => {});
+      throw new Error(
+        `远程有 ${behind} 个新提交，自动合并时出现冲突，已中止并恢复到推送前状态。` +
+          "请在终端进入项目目录执行 git pull --rebase，解决冲突后再发布。\n" +
+          `合并错误：${rebaseError.message}`,
+        { cause: rebaseError },
+      );
+    }
+
+    if (stashed) {
+      try {
+        await runGit("恢复本地改动", ["stash", "pop"]);
+      } catch (popError) {
+        throw new Error(
+          "远程更新已合并，但恢复你未提交的本地改动时失败，改动仍保存在 git stash（stash@{0}）中。" +
+            "请在终端执行 git stash pop 手动恢复后再发布。",
+          { cause: popError },
+        );
+      }
+    }
+
+    return await runGit("推送到 GitHub", ["push"], { timeout: 120000 });
+  }
+}
+
 async function publish() {
   if (!savedFiles.size) throw new Error("本次还没有保存任何歌词");
   // 索引重建挪到这里：批量写入完成后只构建一次，而不是每首歌词都全库重建
   await exec(process.execPath, [join(root, "scripts", "build-index.mjs")], { cwd: root });
   const paths = [...savedFiles].map((path) => relative(root, path));
-  await exec("git", ["add", "--", ...paths], { cwd: root });
-  const title = [...savedTitles].slice(0, 2).join("、");
-  try {
-    await exec("git", ["commit", "-m", `Add lyrics: ${title}${savedTitles.size > 2 ? " 等" : ""}`], { cwd: root });
-  } catch (error) {
-    if (!`${error.stdout ?? ""}${error.stderr ?? ""}`.includes("nothing to commit")) throw error;
+  await runGit("暂存歌词", ["add", "--", ...paths]);
+  const { stdout: stagedPaths } = await runGit("检查暂存改动", ["diff", "--cached", "--name-only", "-z", "--", ...paths]);
+  if (stagedPaths) {
+    const title = [...savedTitles].slice(0, 2).join("、");
+    await runGit("提交歌词", ["commit", "-m", `Add lyrics: ${title}${savedTitles.size > 2 ? " 等" : ""}`, "--", ...paths]);
   }
-  const result = await exec("git", ["push"], { cwd: root, timeout: 120000 });
+  const result = await pushWithAutoRebase();
   savedFiles.clear();
   savedTitles.clear();
   return { message: "已提交并推送到 GitHub", detail: `${result.stdout}${result.stderr}`.trim() };
