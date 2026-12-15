@@ -2,20 +2,42 @@
   "id": "f25ccadef2ba086b",
   "title": "开始懂了",
   "artists": [
-    "孙燕姿"
+    "孙燕姿",
+    "孫燕姿"
   ],
   "album": "我要的幸福",
   "albums": [
-    "我要的幸福"
+    "我要的幸福",
+    "Your Song (2006 新歌+精选)",
+    "Your Song (2006 新歌+精選)",
+    "My Story,Your Song 经典全记录"
   ],
   "language": "zh-Hans",
   "hasTranslation": false,
   "hasTransliteration": false,
-  "aliases": [],
+  "aliases": [
+    "開始懂了"
+  ],
   "sourceIds": {
-    "appleMusicId": "298837675"
+    "qqMusicId": [
+      "003PSWcB4EDl6P"
+    ],
+    "ncmMusicId": [
+      "287719",
+      "287160"
+    ],
+    "appleMusicId": [
+      "298837675",
+      "280911990"
+    ],
+    "isrc": [
+      "TWA530000205"
+    ]
   },
-  "author": {},
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
   "license": "",
   "sourceUrl": ""
 }

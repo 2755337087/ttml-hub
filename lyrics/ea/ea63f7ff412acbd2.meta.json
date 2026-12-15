@@ -1,0 +1,41 @@
+{
+  "id": "ea63f7ff412acbd2",
+  "title": "向云端",
+  "artists": [
+    "小霞",
+    "海洋Bo",
+    "Xiao Xia",
+    "Ocean Bo"
+  ],
+  "album": "向云端",
+  "albums": [
+    "向云端",
+    "向云端 - Single",
+    "向雲端 - Single",
+    "Fly to the top of the cloud - Single"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [
+    "向雲端",
+    "Fly to the top of the cloud"
+  ],
+  "sourceIds": {
+    "qqMusicId": [
+      "0023ZCfd3kq1UA"
+    ],
+    "ncmMusicId": [
+      "2049512697"
+    ],
+    "appleMusicId": [
+      "1691442027"
+    ],
+    "isrc": [
+      "CNZ632300735"
+    ]
+  },
+  "author": {},
+  "license": "",
+  "sourceUrl": ""
+}
