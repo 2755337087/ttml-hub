@@ -1,0 +1,37 @@
+{
+  "id": "47273930e7c6f8f6",
+  "title": "女鞋 (Live)",
+  "artists": [
+    "黄子弘凡",
+    "Lars Huang"
+  ],
+  "album": "音乐缘计划3 第2期",
+  "albums": [
+    "音乐缘计划3 第2期",
+    "音乐缘计划3 第2期 (Live)"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [],
+  "sourceIds": {
+    "qqMusicId": [
+      "001mMGvP3IVP1R"
+    ],
+    "ncmMusicId": [
+      "3460503340"
+    ],
+    "appleMusicId": [
+      "6834881892"
+    ],
+    "isrc": [
+      "HKD013020016"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}
