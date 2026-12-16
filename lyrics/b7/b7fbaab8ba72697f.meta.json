@@ -1,0 +1,39 @@
+{
+  "id": "b7fbaab8ba72697f",
+  "title": "雨中雨 (Live)",
+  "artists": [
+    "黄子弘凡",
+    "黃子弘凡",
+    "Lars Huang"
+  ],
+  "album": "音乐缘计划3 第5期",
+  "albums": [
+    "音乐缘计划3 第5期",
+    "音乐缘计划3 第5期 (Live)",
+    "音樂緣計劃3 第5期 (Live)"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [],
+  "sourceIds": {
+    "qqMusicId": [
+      "002qobgd4NXlJp"
+    ],
+    "ncmMusicId": [
+      "3468292534"
+    ],
+    "appleMusicId": [
+      "6843455300"
+    ],
+    "isrc": [
+      "HKD013050109"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}

@@ -1,0 +1,64 @@
+{
+  "id": "eece84e9125233e2",
+  "title": "开口前 (Live)",
+  "artists": [
+    "容祖儿",
+    "薛之谦",
+    "周深",
+    "刘宇宁",
+    "黄子弘凡",
+    "希林娜依高",
+    "陈立农",
+    "喻言",
+    "蒋敦豪",
+    "王一珩OneSD",
+    "R.E.D",
+    "希林娜依·高",
+    "容祖兒",
+    "薛之謙",
+    "劉宇寧",
+    "黃子弘凡",
+    "陳立農",
+    "蔣敦豪",
+    "Joey Yung",
+    "Joker Xue",
+    "Zhou Shen",
+    "Liu Yu Ning",
+    "Lars Huang",
+    "Curley G",
+    "Chen Linong",
+    "Dunhao Jiang"
+  ],
+  "album": "音乐缘计划3 第4期",
+  "albums": [
+    "音乐缘计划3 第4期",
+    "音乐缘计划3 第4期 (Live)",
+    "音樂緣計劃3 第4期 (Live)"
+  ],
+  "language": "zh-Hans",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "aliases": [
+    "開口前 (Live)"
+  ],
+  "sourceIds": {
+    "qqMusicId": [
+      "0024NyvU2HLLA7"
+    ],
+    "ncmMusicId": [
+      "3465152292"
+    ],
+    "appleMusicId": [
+      "6840139753"
+    ],
+    "isrc": [
+      "HKD013046156"
+    ]
+  },
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
+  "license": "",
+  "sourceUrl": ""
+}
