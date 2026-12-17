@@ -1,0 +1,35 @@
+{
+  "id": "b0941097c3ebdf50",
+  "title": "爱错",
+  "artists": [
+    "王力宏",
+    "Wang Leehom"
+  ],
+  "album": "心中的日月",
+  "albums": [
+    "心中的日月",
+    "Shangri-La"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "愛錯",
+    "Wrong Love"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1134344911",
+      "1429430104"
+    ],
+    "isrc": [
+      "TWA470473010"
+    ],
+    "qqMusicId": [
+      "004fneUm24gD2c"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}
