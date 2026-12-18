@@ -1,0 +1,27 @@
+{
+  "id": "c78bec3c683a7e98",
+  "title": "暧昧",
+  "artists": [
+    "王菲",
+    "Faye Wong"
+  ],
+  "album": "王菲 89-97 32精选",
+  "albums": [
+    "王菲 89-97 32精选",
+    "王菲 89-97 32精選"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "曖昧"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1463501518"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "cb6af1f2c601ffa4",
+  "title": "嘿",
+  "artists": [
+    "王菲"
+  ],
+  "album": "是名王菲 - EP",
+  "albums": [
+    "是名王菲 - EP",
+    "是名王菲"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "6844427557"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}

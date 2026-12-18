@@ -1,0 +1,30 @@
+{
+  "id": "74d1b44a52e50592",
+  "title": "烂醉",
+  "artists": [
+    "颜人中",
+    "顏人中",
+    "Ele Yan"
+  ],
+  "album": "烂醉 - Single",
+  "albums": [
+    "烂醉 - Single",
+    "烂醉",
+    "爛醉 - Single",
+    "爛醉"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "爛醉"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1860206144"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}
