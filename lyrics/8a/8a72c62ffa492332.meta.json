@@ -1,0 +1,33 @@
+{
+  "id": "8a72c62ffa492332",
+  "title": "秋之歌 feat.星尘&诗岸",
+  "artists": [
+    "达嗔之蜗牛"
+  ],
+  "album": "秋之歌",
+  "albums": [
+    "秋之歌",
+    "秋之歌7_OTT"
+  ],
+  "language": "und",
+  "aliases": [
+    "秋之歌 feat.星尘/诗岸Clay"
+  ],
+  "sourceIds": {
+    "ncmMusicId": [
+      "3461695649"
+    ],
+    "qqMusicId": [
+      "003KDmnu0ijg7g"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

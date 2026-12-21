@@ -1,0 +1,35 @@
+{
+  "id": "efc160db48377c96",
+  "title": "奔赴星空",
+  "artists": [
+    "尹昔眠",
+    "Yin Xi Mian"
+  ],
+  "album": "奔赴星空",
+  "albums": [
+    "奔赴星空",
+    "奔赴星空 - EP"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "1778116641"
+    ],
+    "isrc": [
+      "FRX202111598"
+    ],
+    "qqMusicId": [
+      "001bX2td0m37s5"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

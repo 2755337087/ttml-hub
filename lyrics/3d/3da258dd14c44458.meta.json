@@ -1,0 +1,43 @@
+{
+  "id": "3da258dd14c44458",
+  "title": "问 (Live)",
+  "artists": [
+    "梁静茹",
+    "梁靜茹"
+  ],
+  "album": "李宗盛 理性与感性作品音乐会 LIVE",
+  "albums": [
+    "李宗盛 理性与感性作品音乐会 LIVE",
+    "李宗盛的理性与感性作品音乐会",
+    "李宗盛的理性與感性作品音樂會",
+    "理性与感性 作品音乐会"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "问",
+    "問"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1329432185"
+    ],
+    "isrc": [
+      "TWK950700009"
+    ],
+    "ncmMusicId": [
+      "108143"
+    ],
+    "qqMusicId": [
+      "002a98BB4JmDdM"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a3411afbede7da3a",
+  "title": "错的时间遇见对的你",
+  "artists": [
+    "郑亦辰",
+    "鄭亦辰"
+  ],
+  "album": "错的时间遇见对的你",
+  "albums": [
+    "错的时间遇见对的你",
+    "错的时间遇见对的你 (现场合唱版) - Single",
+    "錯的時間遇見對的你 (現場合唱版) - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "错的时间遇见对的你 (现场合唱版)",
+    "错的时间遇见对的你 (现场合唱版和声伴奏)",
+    "錯的時間遇見對的你 (現場合唱版)",
+    "錯的時間遇見對的你 (現場合唱版和聲伴奏)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1700646196",
+      "1700646198"
+    ],
+    "isrc": [
+      "HKC992324888",
+      "HKG732374177"
+    ],
+    "qqMusicId": [
+      "004Xzwlf2RxjTJ"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

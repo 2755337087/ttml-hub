@@ -1,0 +1,46 @@
+{
+  "id": "61bae42b8be4da06",
+  "title": "暗涌",
+  "artists": [
+    "杨丞琳",
+    "楊丞琳",
+    "Rainie Yang"
+  ],
+  "album": "为爱启丞演唱会影音双抢先听版",
+  "albums": [
+    "为爱启丞演唱会影音双抢先听版",
+    "抢先热恋 杨丞琳 为爱启丞 (抢先听版)",
+    "杨丞琳 再见 青春 极精选",
+    "搶先熱戀 楊丞琳 為愛啟丞 (搶先聽版)",
+    "楊丞琳 再見 青春 極精選",
+    "Rainie Yang Essential"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "暗湧"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "596343474",
+      "1322081523"
+    ],
+    "isrc": [
+      "TWA471302002"
+    ],
+    "ncmMusicId": [
+      "25713074"
+    ],
+    "qqMusicId": [
+      "004RQWJa22orCa"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
