@@ -1,0 +1,31 @@
+{
+  "id": "456f29031887032e",
+  "title": "百年好合",
+  "artists": [
+    "徐佳莹",
+    "徐佳瑩",
+    "Lala Hsu"
+  ],
+  "album": "声音的隐喻",
+  "albums": [
+    "声音的隐喻",
+    "声音的隐喻 (Between Sounds)",
+    "聲音的隱喻",
+    "Between Sounds"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "百年好合 (Ever After)",
+    "Ever After"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "6835774366"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}

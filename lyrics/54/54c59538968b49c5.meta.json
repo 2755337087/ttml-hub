@@ -1,0 +1,32 @@
+{
+  "id": "54c59538968b49c5",
+  "title": "饿醒的我们",
+  "artists": [
+    "徐佳莹",
+    "徐佳瑩",
+    "Lala Hsu"
+  ],
+  "album": "声音的隐喻",
+  "albums": [
+    "声音的隐喻",
+    "声音的隐喻 (Between Sounds)",
+    "聲音的隱喻",
+    "Between Sounds"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "饿醒的我们 (Our Breakfast)",
+    "餓醒的我們",
+    "Our Breakfast"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "6835774373"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}

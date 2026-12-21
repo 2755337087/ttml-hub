@@ -1,0 +1,25 @@
+{
+  "id": "9ac0c4e5ab77a3e3",
+  "title": "NEON",
+  "artists": [
+    "A2O",
+    "A2O LITE"
+  ],
+  "album": "NEON - Single",
+  "albums": [
+    "NEON - Single",
+    "NEON"
+  ],
+  "language": "en",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "6820428730"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": true
+}

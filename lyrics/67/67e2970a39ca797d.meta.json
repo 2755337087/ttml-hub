@@ -1,0 +1,32 @@
+{
+  "id": "67e2970a39ca797d",
+  "title": "锱铢人",
+  "artists": [
+    "徐佳莹",
+    "徐佳瑩",
+    "Lala Hsu"
+  ],
+  "album": "声音的隐喻",
+  "albums": [
+    "声音的隐喻",
+    "声音的隐喻 (Between Sounds)",
+    "聲音的隱喻",
+    "Between Sounds"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "锱铢人 (The Scorekeeper)",
+    "錙銖人",
+    "The Scorekeeper"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "6835774369"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}

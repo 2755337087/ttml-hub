@@ -1,0 +1,28 @@
+{
+  "id": "742a70c22a44a2b3",
+  "title": "陀飞轮",
+  "artists": [
+    "陈奕迅",
+    "陳奕迅",
+    "Eason Chan"
+  ],
+  "album": "Time Flies 2010 - EP",
+  "albums": [
+    "Time Flies 2010 - EP",
+    "Time Flies 2010"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "陀飛輪"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1443717750"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "c0a182d549ee07af",
+  "title": "无名氏",
+  "artists": [
+    "MC 张天赋",
+    "MC 張天賦",
+    "MC Cheung Tinfu"
+  ],
+  "album": "无名氏 - Single",
+  "albums": [
+    "无名氏 - Single",
+    "无名氏",
+    "無名氏 - Single",
+    "無名氏"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "無名氏"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1868628419"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}
