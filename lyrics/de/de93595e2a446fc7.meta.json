@@ -1,0 +1,39 @@
+{
+  "id": "de93595e2a446fc7",
+  "title": "我们的歌",
+  "artists": [
+    "王力宏",
+    "Wang Leehom"
+  ],
+  "album": "改变自己",
+  "albums": [
+    "改变自己",
+    "改變自己",
+    "Change Me"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "我們的歌",
+    "Our Song"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1691044822"
+    ],
+    "isrc": [
+      "TWA470714005"
+    ],
+    "qqMusicId": [
+      "000NqZLy2lfXjT"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
