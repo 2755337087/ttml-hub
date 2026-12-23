@@ -1,0 +1,38 @@
+{
+  "id": "4207797aea5944df",
+  "title": "爱我还是他",
+  "artists": [
+    "陶喆"
+  ],
+  "album": "太平盛世",
+  "albums": [
+    "太平盛世"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "愛我還是他"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "905206660"
+    ],
+    "isrc": [
+      "TWE830512006"
+    ],
+    "ncmMusicId": [
+      "150432"
+    ],
+    "qqMusicId": [
+      "0044lCLh0QK3am"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

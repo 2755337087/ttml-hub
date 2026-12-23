@@ -1,0 +1,30 @@
+{
+  "id": "144bb858e255e4b3",
+  "title": "铭记",
+  "artists": [
+    "张杰",
+    "張杰",
+    "Jason Zhang"
+  ],
+  "album": "铭记 - Single",
+  "albums": [
+    "铭记 - Single",
+    "铭记",
+    "銘記 - Single",
+    "銘記"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "銘記"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1835990641"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false
+}
