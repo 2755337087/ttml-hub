@@ -1,0 +1,41 @@
+{
+  "id": "1845d0dd7128695b",
+  "title": "恋人心",
+  "artists": [
+    "魏新雨",
+    "Wei Xin Yu"
+  ],
+  "album": "恋人心 - Single",
+  "albums": [
+    "恋人心 - Single",
+    "恋人心",
+    "戀人心 - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "戀人心"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1500370652"
+    ],
+    "isrc": [
+      "FR10S2054590"
+    ],
+    "ncmMusicId": [
+      "28668855"
+    ],
+    "qqMusicId": [
+      "000AiNwg0VofTx"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
