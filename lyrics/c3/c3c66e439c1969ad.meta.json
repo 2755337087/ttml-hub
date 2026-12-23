@@ -1,0 +1,35 @@
+{
+  "id": "c3c66e439c1969ad",
+  "title": "摇啊摇",
+  "artists": [
+    "门尼",
+    "門尼",
+    "Menny"
+  ],
+  "album": "摇啊摇 - Single",
+  "albums": [
+    "摇啊摇 - Single",
+    "搖啊搖 - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "搖啊搖"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1671945030"
+    ],
+    "isrc": [
+      "FR2X42391781"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

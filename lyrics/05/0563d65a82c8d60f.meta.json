@@ -1,0 +1,42 @@
+{
+  "id": "0563d65a82c8d60f",
+  "title": "慢慢等 (全新编曲)",
+  "artists": [
+    "韦礼安",
+    "韋禮安",
+    "WeiBird"
+  ],
+  "album": "首张同名全创作专辑",
+  "albums": [
+    "首张同名全创作专辑",
+    "首張同名全創作專輯"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "慢慢等 (全新編曲)",
+    "Wait Slowly (New Arrangement)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "535064672"
+    ],
+    "isrc": [
+      "TWA211024705"
+    ],
+    "ncmMusicId": [
+      "160035"
+    ],
+    "qqMusicId": [
+      "003I3h6A0wZ3YL"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

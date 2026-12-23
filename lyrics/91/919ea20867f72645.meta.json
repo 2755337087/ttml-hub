@@ -1,0 +1,41 @@
+{
+  "id": "919ea20867f72645",
+  "title": "My Love",
+  "artists": [
+    "颜人中",
+    "顏人中",
+    "Ele Yan"
+  ],
+  "album": "My Love - Single",
+  "albums": [
+    "My Love - Single",
+    "感情事故"
+  ],
+  "language": "zh-Hant",
+  "aliases": [
+    "My love"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1860510345"
+    ],
+    "isrc": [
+      "DGA052047309"
+    ],
+    "ncmMusicId": [
+      "1493976789"
+    ],
+    "qqMusicId": [
+      "001u00bx1zwWfr"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
