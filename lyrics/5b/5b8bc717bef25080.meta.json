@@ -2,20 +2,39 @@
   "id": "5b8bc717bef25080",
   "title": "欧若拉",
   "artists": [
-    "张韶涵"
+    "张韶涵",
+    "張韶涵",
+    "Angela Chang"
   ],
   "album": "欧若拉",
   "albums": [
-    "欧若拉"
+    "欧若拉",
+    "歐若拉"
   ],
   "language": "zh-Hans",
   "hasTranslation": false,
   "hasTransliteration": false,
-  "aliases": [],
+  "aliases": [
+    "歐若拉"
+  ],
   "sourceIds": {
-    "appleMusicId": "535770131"
+    "appleMusicId": [
+      "535770131"
+    ],
+    "isrc": [
+      "TWA210419902"
+    ],
+    "ncmMusicId": [
+      "327157"
+    ],
+    "qqMusicId": [
+      "001t1qJd0DaKOs"
+    ]
   },
-  "author": {},
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  },
   "license": "",
   "sourceUrl": ""
 }

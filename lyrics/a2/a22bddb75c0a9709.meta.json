@@ -1,0 +1,38 @@
+{
+  "id": "a22bddb75c0a9709",
+  "title": "感官先生",
+  "artists": [
+    "刘凤瑶",
+    "劉鳳瑤"
+  ],
+  "album": "感官先生 - Single",
+  "albums": [
+    "感官先生 - Single",
+    "感官先生"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "1470373109"
+    ],
+    "isrc": [
+      "HKE671900322"
+    ],
+    "ncmMusicId": [
+      "1375539402"
+    ],
+    "qqMusicId": [
+      "002Kb6741nuhcw"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "0404dec97b7d4006",
+  "title": "没有什么不同",
+  "artists": [
+    "曲婉婷",
+    "Wanting"
+  ],
+  "album": "我的歌声里 (Celebration Version)",
+  "albums": [
+    "我的歌声里 (Celebration Version)",
+    "Everything In The World (Deluxe Version)",
+    "Everything In The World (白金庆功版)",
+    "我的歌聲裡 (Celebration Version)",
+    "Everything in the World (Deluxe Version)"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "沒有什麼不同",
+    "Not That Different"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1443310223",
+      "571055839"
+    ],
+    "isrc": [
+      "CAN111100648"
+    ],
+    "ncmMusicId": [
+      "25713024"
+    ],
+    "qqMusicId": [
+      "003gab3g2kUMwd"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

@@ -2,11 +2,14 @@
   "id": "64ede346545048fe",
   "title": "南方姑娘",
   "artists": [
-    "赵雷"
+    "赵雷",
+    "趙雷",
+    "Lei Zhao"
   ],
   "album": "赵小雷",
   "albums": [
-    "赵小雷"
+    "赵小雷",
+    "趙小雷"
   ],
   "language": "zh-Hans",
   "hasTranslation": false,
@@ -15,6 +18,15 @@
   "sourceIds": {
     "appleMusicId": [
       "1722413132"
+    ],
+    "isrc": [
+      "CNZ882302265"
+    ],
+    "ncmMusicId": [
+      "202373"
+    ],
+    "qqMusicId": [
+      "001O8Fq6090GIP"
     ]
   },
   "author": {},

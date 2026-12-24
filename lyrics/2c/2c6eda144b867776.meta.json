@@ -1,0 +1,38 @@
+{
+  "id": "2c6eda144b867776",
+  "title": "远走高飞",
+  "artists": [
+    "金志文",
+    "Jin Zhi Wen"
+  ],
+  "album": "远走高飞 - Single",
+  "albums": [
+    "远走高飞 - Single",
+    "远走高飞",
+    "遠走高飛 - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "遠走高飛"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1714936144"
+    ],
+    "isrc": [
+      "DGA0L2361867"
+    ],
+    "qqMusicId": [
+      "001U4Yi61OJlcE"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9d8ba6bd96d4ca34",
+  "title": "Toxic",
+  "artists": [
+    "布兰妮·斯皮尔斯",
+    "Britney Spears"
+  ],
+  "album": "In the Zone",
+  "albums": [
+    "In the Zone",
+    "流行禁區",
+    "流行禁区"
+  ],
+  "language": "en",
+  "aliases": [
+    "中你的毒"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "251948354"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": true,
+  "hasTransliteration": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "69911fe11cabceb4",
+  "title": "金鳞 (Live)",
+  "artists": [
+    "黄子弘凡",
+    "早安",
+    "黃子弘凡",
+    "Lars Huang",
+    "Good morning"
+  ],
+  "album": "音你而来第二季 第5期 (Live)",
+  "albums": [
+    "音你而来第二季 第5期 (Live)",
+    "音你而来第二季 第5期",
+    "音你而来2 第5期",
+    "音你而來第二季 第5期 (Live)"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "金鳞 (Live伴奏)",
+    "金鱗 (Live)",
+    "金鱗 (Live伴奏)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1813833738",
+      "1813833744"
+    ],
+    "isrc": [
+      "CN2DY2501666",
+      "CN2DY2501674"
+    ],
+    "ncmMusicId": [
+      "2699643689"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

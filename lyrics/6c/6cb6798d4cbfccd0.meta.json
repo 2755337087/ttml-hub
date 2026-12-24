@@ -1,0 +1,39 @@
+{
+  "id": "6cb6798d4cbfccd0",
+  "title": "别叫我达芬奇",
+  "artists": [
+    "Lil Ghost小鬼",
+    "Ghost (王琳凯)",
+    "Lil Ghost"
+  ],
+  "album": "Lil Ghost 2.0 - EP",
+  "albums": [
+    "Lil Ghost 2.0 - EP",
+    "Lil Ghost 2.0"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "Don't Call Me Da Vinci",
+    "別叫我達芬奇"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1519152677"
+    ],
+    "isrc": [
+      "FRX202014819"
+    ],
+    "ncmMusicId": [
+      "1362247767"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

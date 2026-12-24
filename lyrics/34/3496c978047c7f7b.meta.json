@@ -1,0 +1,43 @@
+{
+  "id": "3496c978047c7f7b",
+  "title": "街角的晚风",
+  "artists": [
+    "陈小春",
+    "陳小春",
+    "Jordan Chan"
+  ],
+  "album": "街角的晚风",
+  "albums": [
+    "街角的晚风",
+    "街角的晚风 - Single",
+    "街角的晚風 - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "街角的晚风 (伴奏)",
+    "街角的晚風",
+    "街角的晚風 (伴奏)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1863367448",
+      "1863367451"
+    ],
+    "isrc": [
+      "DGA082566068",
+      "DGA082566069"
+    ],
+    "qqMusicId": [
+      "001e2FJz3QXaf0"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

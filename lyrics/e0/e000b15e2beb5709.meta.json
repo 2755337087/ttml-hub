@@ -1,0 +1,29 @@
+{
+  "id": "e000b15e2beb5709",
+  "title": "Circus",
+  "artists": [
+    "布兰妮·斯皮尔斯",
+    "Britney Spears"
+  ],
+  "album": "Circus (Deluxe Version)",
+  "albums": [
+    "Circus (Deluxe Version)",
+    "妮裳馬戲團(豪華版)",
+    "妮裳马戏团(豪华版)"
+  ],
+  "language": "en",
+  "aliases": [
+    "妮裳馬戲團",
+    "妮裳马戏团"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "990422391"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": true,
+  "hasTransliteration": false
+}

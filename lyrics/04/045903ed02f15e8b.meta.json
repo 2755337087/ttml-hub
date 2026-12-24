@@ -1,0 +1,40 @@
+{
+  "id": "045903ed02f15e8b",
+  "title": "谢谢你的爱 (Live)",
+  "artists": [
+    "黄子弘凡",
+    "黃子弘凡",
+    "Lars Huang"
+  ],
+  "album": "声生不息·大湾区季 (第一期 Live)",
+  "albums": [
+    "声生不息·大湾区季 (第一期 Live)",
+    "声生不息·大湾区季 第1期",
+    "聲生不息·大灣區季 (第一期 Live)"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "谢谢你的爱 (live)",
+    "謝謝你的愛 (Live)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1786985703"
+    ],
+    "isrc": [
+      "DGA0S2429867"
+    ],
+    "ncmMusicId": [
+      "2651495966"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": true,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

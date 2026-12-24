@@ -1,0 +1,38 @@
+{
+  "id": "ad04fd66fe48fdf8",
+  "title": "我的名字",
+  "artists": [
+    "焦迈奇",
+    "焦邁奇",
+    "Maiqi Jiao"
+  ],
+  "album": "我的名字",
+  "albums": [
+    "我的名字"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "1460382161"
+    ],
+    "isrc": [
+      "FR2X41946308"
+    ],
+    "ncmMusicId": [
+      "554241732"
+    ],
+    "qqMusicId": [
+      "002UKFwN1lc11D"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

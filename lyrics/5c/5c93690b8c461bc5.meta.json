@@ -1,0 +1,38 @@
+{
+  "id": "5c93690b8c461bc5",
+  "title": "台",
+  "artists": [
+    "莫文蔚",
+    "Karen Mok"
+  ],
+  "album": "L!VE IS… Karen Mok",
+  "albums": [
+    "L!VE IS… Karen Mok",
+    "拉活…莫文蔚"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "300118904"
+    ],
+    "isrc": [
+      "TWA470719006"
+    ],
+    "ncmMusicId": [
+      "277076"
+    ],
+    "qqMusicId": [
+      "003kSKeZ1YcEih"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": true,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

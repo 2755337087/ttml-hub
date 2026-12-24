@@ -1,0 +1,40 @@
+{
+  "id": "eed590836074d0aa",
+  "title": "冬至",
+  "artists": [
+    "莫文蔚",
+    "Karen Mok"
+  ],
+  "album": "一朵金花",
+  "albums": [
+    "一朵金花",
+    "Golden Flower"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "Winter Solstice"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1464499856"
+    ],
+    "isrc": [
+      "HKB620001020"
+    ],
+    "ncmMusicId": [
+      "277569"
+    ],
+    "qqMusicId": [
+      "001Nvb911unqrm"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
