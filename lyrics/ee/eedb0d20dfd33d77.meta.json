@@ -1,0 +1,41 @@
+{
+  "id": "eedb0d20dfd33d77",
+  "title": "情蛊",
+  "artists": [
+    "白翎",
+    "朱强",
+    "朱強",
+    "ZhuQiang"
+  ],
+  "album": "情蛊",
+  "albums": [
+    "情蛊",
+    "情蛊 (《情蛊》广播剧同名主题曲) - Single",
+    "情蠱 (《情蠱》廣播劇同名主題曲) - Single"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "情蛊 (《情蛊》广播剧同名主题曲)",
+    "情蠱 (《情蠱》廣播劇同名主題曲)"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1845266393"
+    ],
+    "isrc": [
+      "QNSM12504275"
+    ],
+    "ncmMusicId": [
+      "2750128779"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}

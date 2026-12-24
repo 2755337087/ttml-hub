@@ -1,0 +1,38 @@
+{
+  "id": "cb400febf825c048",
+  "title": "是是非非",
+  "artists": [
+    "陶喆"
+  ],
+  "album": "陶喆同名专辑",
+  "albums": [
+    "陶喆同名专辑",
+    "David Tao",
+    "陶喆同名專輯"
+  ],
+  "language": "zh-Hans",
+  "aliases": [],
+  "sourceIds": {
+    "appleMusicId": [
+      "1416149939"
+    ],
+    "isrc": [
+      "TWC219701009"
+    ],
+    "ncmMusicId": [
+      "150665"
+    ],
+    "qqMusicId": [
+      "001JWIf42BC7fq"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
