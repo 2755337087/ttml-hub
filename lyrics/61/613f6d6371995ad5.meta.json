@@ -1,0 +1,42 @@
+{
+  "id": "613f6d6371995ad5",
+  "title": "天黑黑",
+  "artists": [
+    "方泂鑌",
+    "方烱彬",
+    "Abin Fang"
+  ],
+  "album": "坏人情歌 遗憾",
+  "albums": [
+    "坏人情歌 遗憾",
+    "坏人情歌：遗憾",
+    "坏人情歌:遗憾",
+    "壞人情歌:遺憾",
+    "Huai Ren Qing Ge : Yi Han"
+  ],
+  "language": "zh-Hans",
+  "aliases": [
+    "Tian Hei Hei"
+  ],
+  "sourceIds": {
+    "appleMusicId": [
+      "1620818551",
+      "6835356080"
+    ],
+    "isrc": [
+      "TWI430900302"
+    ],
+    "ncmMusicId": [
+      "82556"
+    ]
+  },
+  "isrc": "",
+  "license": "",
+  "sourceUrl": "",
+  "hasTranslation": false,
+  "hasTransliteration": false,
+  "author": {
+    "githubId": "76586484",
+    "githubLogin": "2755337087"
+  }
+}
